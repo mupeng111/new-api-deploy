@@ -1,3 +1,3 @@
-FROM calciumion/new-api:v1.0.0-rc.52
+FROM calciumion/new-api:latest
 EXPOSE 3000
 VOLUME ["/data"]
